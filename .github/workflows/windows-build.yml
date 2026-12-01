@@ -1,4 +1,5 @@
 name: Windows Cloud Build
+name: Windows Cloud Build
 on:
   workflow_dispatch:
 jobs:
@@ -15,13 +16,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
       - name: Build Windows installer
-        run: npm run build:win
+        run: npx electron-builder --win nsis --publish never
       - name: Upload installer
         uses: actions/upload-artifact@v4
         with:
           name: jiaduobao-paiban-1.3.1-windows
-          path: |
-            dist/*.exe
-            dist/latest.yml
+          path: dist/*.exe
           if-no-files-found: error
           retention-days: 14

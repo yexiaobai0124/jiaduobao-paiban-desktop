@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+*.log
+.DS_Store
+*.bak
+*.backup
+*.原版备份
+*.tgz
+error-lines.txt 
+app/index.html.原版备份 
+app/index.html.* 

@@ -1,5 +1,4 @@
 name: Windows Cloud Build
-name: Windows Cloud Build
 on:
   workflow_dispatch:
 jobs:
